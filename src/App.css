@@ -2541,3 +2541,15 @@
     transition: none;
   }
 }
+
+
+/* Improve contact label readability */
+.contact-section .contact-email-label {
+  color: #a9a2b8;
+  opacity: 1;
+  letter-spacing: 0.12em;
+}
+
+.contact-section .contact-email {
+  color: #eeeaf7;
+}
