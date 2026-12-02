@@ -483,10 +483,14 @@ gsap.fromTo(
     </p>
 
     <div className="hero-actions">
-      <a className="hero-primary" href="#work">
-        View my work <span>↗</span>
-      </a>
-
+     <a
+  className="hero-primary"
+  href="https://github.com/rishabkarupakala-cmyk"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Visit my GitHub <span>↗</span>
+</a>
       <a className="hero-secondary" href="/resume.pdf" download>
         Download resume <span>↓</span>
       </a>
