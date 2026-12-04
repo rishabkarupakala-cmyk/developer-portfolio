@@ -375,7 +375,7 @@
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-top: 1px solid var(--border);
+  
 }
 
 .skill-item {
